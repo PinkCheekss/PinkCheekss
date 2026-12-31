@@ -12,7 +12,8 @@
 
 <p align="right">$\color{##9e9e9e}{\text{♡ ⠀𓏼⠀ isla . ochako⠀ , she  , ENFP  , English - Dutch  , 16  ⠀.}}$
 
-<p align="right">Custodia is a browser-based coding platform we built for our college crew, with an in-browser editor, instant code execution and practice sets for Python, SQL, Java, C, DSA, DBMS and ML. We also take part in hackathons, with our first one coming up next week.</p>
+<p align="right">DNI.</p>
+<p align="right">Toxic bakudeku/kiribaku/izuchao/togachako fans please avoid interacting with me, im not interested in going into a ship war with you. Also, DNI racists, transphobes, homophobes, etc. so basic DNI overall.</p>
 
 
 <h3 align="center">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ ✦ ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</h3>
