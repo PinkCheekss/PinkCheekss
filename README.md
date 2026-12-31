@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://files.catbox.moe/b43olz.gif" alt="MyBanner" width="100%">
+  <img src="https://files.catbox.moe/zh7tda.webp" alt="MyBanner" width="100%">
 </div>
 
 <br>
@@ -16,5 +16,8 @@
 <p align="right">Toxic bakudeku/kiribaku/izuchao/togachako fans please avoid interacting with me, im not interested in going into a ship war with you. Also, DNI racists, transphobes, homophobes, etc. so basic DNI overall.</p>
 
 
-<img src="https://files.catbox.moe/08z07g.jpg" alt="Icon" width="180" align="left">
+<div align="center">
+  <img src="https://files.catbox.moe/601um6.png" alt="MyBanner" width="100%">
+</div>
 
+<br>
