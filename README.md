@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://files.catbox.moe/0v7xrw.gif" alt="MyBanner" width="100%">
+  <img src="https://files.catbox.moe/t1nhi4.jpg" alt="MyBanner" width="100%">
 </div>
 
 <br>
