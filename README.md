@@ -18,7 +18,7 @@
 
 <h3 align="center">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ ✦ ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</h3>
 
-<img src="permit.jpg" alt="Icon" width="180" align="left">
+<img src="https://files.catbox.moe/08z07g.jpg" alt="Icon" width="180" align="left">
 
 <p><img src="https://img.shields.io/badge/Beyond_the_code-000000?style=for-the-badge" alt="Beyond the code"></p>
 
