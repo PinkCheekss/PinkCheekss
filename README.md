@@ -10,7 +10,7 @@
 
 <img src="custodia.jpg" alt="Icon" width="180" align="right">
 
-<p align="right"><img src="https://img.shields.io/badge/Hey_It%27s_me_Aditya-000000?style=for-the-badge" alt="Hey It's me Aditya"></p>
+<p align="right"><img src="https://files.catbox.moe/ni7te2.jpg" alt="Hey It's me Aditya"></p>
 
 <h3 align="right">Co-founder of Custodia</h3>
 
