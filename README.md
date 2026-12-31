@@ -8,9 +8,7 @@
 
 <h3 align="center">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ ✦ ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</h3>
 
-<img src="custodia.jpg" alt="Icon" width="180" align="right">
-
-<p align="right"><img src="https://files.catbox.moe/ni7te2.jpg" alt="Hey It's me Aditya"></p>
+<img src="https://files.catbox.moe/ni7te2.jpg" alt="Icon" width="180" align="right">
 
 <h3 align="right">Co-founder of Custodia</h3>
 
